@@ -35,17 +35,20 @@ const AddLogModal = ({ techs: { techs }, addLog, getTechs }) => {
         <div className="row">
           <div className="input-field">
             <input
+              id="add-log-message"
               type="text"
               value={message}
               name="message"
               onChange={(e) => setMessage(e.target.value)}
             />
-            <label htmlFor="message">Log Message</label>
+            <label htmlFor="add-log-message">Log Message</label>
           </div>
         </div>
         <div className="row">
-          <div className="input-field">
+          <div>
+            <label htmlFor="add-log-tech">Technician</label>
             <select
+              id="add-log-tech"
               name="tech"
               value={tech}
               className="browser-default"
